@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="380" viewBox="0 0 900 380" role="img" aria-label="Workflow Streams: the model Activity publishes batches to the Workflow; your gateway long-polls from an offset and serves browsers" class="dg"><style>.dg{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}
+.dg .zone{fill:none;stroke:#5B5873;stroke-width:1.2;stroke-dasharray:5 4}
+.dg .zone.t{stroke:#B4432F}
+.dg .zl{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:10.5px;font-weight:600;letter-spacing:.06em;fill:#5B5873}
+.dg .zl.t{fill:#B4432F}
+.dg .box{fill:#FFFFFF;stroke:#3B3FB6;stroke-width:1.4}
+.dg .box.off{stroke:#E2DFEC;stroke-dasharray:4 3}
+.dg .box.stopped{fill:#F7F6FB;stroke:#E2DFEC}
+.dg .bt{font-size:13px;font-weight:600;fill:#1B1A2E}
+.dg .bs{font-size:11px;fill:#5B5873}
+.dg .ln{stroke:#3B3FB6;stroke-width:1.6}
+.dg .ar{fill:#3B3FB6}
+.dg .note{font-size:11px;fill:#5B5873}
+.dg .v{stroke-width:1.3}
+.dg .v.none{fill:#FFFFFF;stroke:#E2DFEC;stroke-dasharray:4 3}
+.dg .v.cur{fill:#E3F2EA;stroke:#1F7A52}
+.dg .v.drn{fill:#FBF0DC;stroke:#9A6407}
+.dg .v.dnd{fill:#F7F6FB;stroke:#5B5873}
+.dg .v.rmp{fill:#ECEDFA;stroke:#3B3FB6}
+.dg .chiptxt{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:10.5px;font-weight:600;fill:#1B1A2E}
+.dg .case{stroke-width:1.2}
+.dg .case.run{fill:#FFFFFF;stroke:#3B3FB6}
+.dg .case.done{fill:#F7F6FB;stroke:#E2DFEC}
+.dg .zone.w{stroke:#3B3FB6;stroke-dasharray:3 3;fill:none}
+.dg .al{font-size:11px;fill:#1B1A2E}
+.dg .ln2{stroke:#1F7A52;stroke-width:1.6}
+.dg .ar2{fill:#1F7A52}
+.dg .axis{stroke:#E2DFEC;stroke-width:1}
+.dg .tk.sig{fill:#9A6407}
+.dg .tk.upd{fill:#1F7A52}
+.dg .tk.act,.dg .tk.wf{fill:#3B3FB6}
+.dg .tk.wft{fill:#5B5873}</style><rect x="0.5" y="0.5" width="899" height="379" rx="14" fill="#F7F6FB" stroke="#E2DFEC"/><defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" class="ar"/></marker><marker id="ar2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" class="ar2"/></marker></defs><rect x="8" y="8" width="572" height="364" rx="12" class="zone"/><text x="22" y="30" class="zl">YOUR SYSTEMS</text><rect x="600" y="8" width="292" height="364" rx="12" class="zone t"/><text x="614" y="30" class="zl t">TEMPORAL SERVICE (DEV SERVER OR CLOUD)</text><rect x="24" y="50" width="130" height="56" rx="8" class="box"/><text x="36" y="71" class="bt">Browsers</text><text x="36" y="88" class="bs">many per run</text><rect x="210" y="50" width="200" height="56" rx="8" class="box"/><text x="222" y="71" class="bt">SSE gateway</text><text x="222" y="88" class="bs">one subscriber per run</text><rect x="24" y="150" width="400" height="212" rx="10" class="zone w"/><text x="38" y="172" class="zl">WORKER (YOUR CODE)</text><rect x="176" y="186" width="236" height="62" rx="8" class="box"/><text x="188" y="207" class="bt">Activity: model call</text><text x="188" y="224" class="bs">publishes a batch</text><text x="188" y="238" class="bs">every 200 ms</text><rect x="176" y="280" width="236" height="62" rx="8" class="box"/><text x="188" y="301" class="bt">Workflow code</text><text x="188" y="318" class="bs">the agent loop; holds the</text><text x="188" y="332" class="bs">stream log, answers polls</text><rect x="616" y="50" width="260" height="292" rx="8" class="box"/><text x="628" y="71" class="bt">Workflow Execution</text><text x="628" y="88" class="bs">one per agent run</text><text x="628" y="102" class="bs"></text><text x="628" y="116" class="bs">Event History records each</text><text x="628" y="130" class="bs">batch (a Signal) and each</text><text x="628" y="144" class="bs">poll (an Update): it grows</text><text x="628" y="158" class="bs">with tokens delivered</text><line x1="412" y1="70" x2="612" y2="70" class="ln" marker-end="url(#ar)"/><text x="512.0" y="62" class="al" text-anchor="middle">subscribe from offset N</text><line x1="612" y1="94" x2="414" y2="94" class="ln2" marker-end="url(#ar2)"/><text x="513.0" y="112" class="al" text-anchor="middle">events after N</text><line x1="208" y1="78" x2="158" y2="78" class="ln2" marker-end="url(#ar2)"/><text x="183.0" y="70" class="al" text-anchor="middle">SSE</text><line x1="414" y1="206" x2="612" y2="206" class="ln" marker-end="url(#ar)"/><text x="513.0" y="198" class="al" text-anchor="middle">publish batch (Signal)</text><line x1="612" y1="312" x2="414" y2="312" class="ln2" marker-end="url(#ar2)"/><text x="422" y="304" class="al" text-anchor="start">Workflow Task: append, answer</text></svg>
